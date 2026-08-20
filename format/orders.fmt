@@ -1,0 +1,8 @@
+14.0
+6
+1       SQLCHAR       0       12      "\t"   1     OrderID              ""
+2       SQLCHAR       0       12      "\t"   2     CustomerID           ""
+3       SQLCHAR       0       100     "\t"   3     ProductName          SQL_Latin1_General_CP1_CI_AS
+4       SQLCHAR       0       10      "\t"   4     Quantity             ""
+5       SQLCHAR       0       20      "\t"   5     UnitPrice            ""
+6       SQLCHAR       0       10      "\n"   6     OrderDate            ""
